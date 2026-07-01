@@ -1,0 +1,11 @@
+Huffman Coding is a lossless data compression algorithm.
+
+This sample file demonstrates the compression and decompression capabilities of the Huffman File Compressor.
+
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD
+
+The quick brown fox jumps over the lazy dog.
+1234567890
